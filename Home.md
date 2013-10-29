@@ -1,8 +1,8 @@
-LaunchApp Tag Maker allows you to create tags that can launch any apps available in store or installed on the phone. This project is a sample app supporting the wiki article [How to launch apps available in the store using NFC LaunchApp tag](http://www.developer.nokia.com/Community/Wiki/How_to_launch_apps_available_in_the_store_using_NFC_LaunchApp_tag#How_to_write_LaunchApp_content_into_a_NFC_tag).
+LaunchApp Tag Maker allows you to create tags that can launch any apps available in store or installed on the phone. This project is a sample app supporting the wiki article [How to launch apps available in the store using NFC LaunchApp tag](http://www.developer.nokia.com/Community/Wiki/How_to_launch_apps_available_in_the_store_using_NFC_LaunchApp_tag).
 
 ## How to use the app
 
-The app demonstrates how to use LaunchApp protocol with NFC tag for Windows Phone 8, which is explained in details in the wiki article [How to launch apps available in the store using NFC LaunchApp tag](http://www.developer.nokia.com/Community/Wiki/How_to_launch_apps_available_in_the_store_using_NFC_LaunchApp_tag#How_to_write_LaunchApp_content_into_a_NFC_tag).
+The app demonstrates how to use LaunchApp protocol with NFC tag for Windows Phone 8, which is explained in details in the wiki article [How to launch apps available in the store using NFC LaunchApp tag](http://www.developer.nokia.com/Community/Wiki/How_to_launch_apps_available_in_the_store_using_NFC_LaunchApp_tag).
 
 If you want to create a LaunchApp for a specific app, then you need to obtain the application ID. There are two ways to get this ID:
 
